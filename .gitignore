@@ -1,0 +1,8 @@
+# The filled-in company layer is competitive information and this repo is public.
+# Only the TEMPLATE ships. This rule exists so a real one cannot be committed by accident.
+reference/house-voice.md
+
+# Scratch
+*.local.md
+.DS_Store
+Thumbs.db
